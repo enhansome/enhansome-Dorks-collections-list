@@ -24,17 +24,17 @@ Thank you for following me! [@cyb\_detective](https://cybdetective.com)
 
 <h2>Netlas dorks</h2>
 
-<https://github.com/netlas-io/netlas-dorks> ⭐ 212 | 🐛 0 | 📅 2026-11-22\
+<https://github.com/netlas-io/netlas-dorks> ⭐ 213 | 🐛 0 | 📅 2026-11-22\
 <https://github.com/netlas-io/netlas-cookbook> ⭐ 910 | 🐛 0 | 🌐 Python | 📅 2026-11-22
 
 <a name="githubdorks"></a>
 
 <h2>Github dorks</h2>
 
-<https://github.com/techgaun/github-dorks> ⭐ 3,312 | 🐛 10 | 🌐 Python | 📅 2026-09-15</br>
+<https://github.com/techgaun/github-dorks> ⭐ 3,313 | 🐛 10 | 🌐 Python | 📅 2026-09-15</br>
 <https://github.com/jcesarstef/ghhdb-Github-Hacking-Database> ⭐ 256 | 🐛 0 | 📅 2026-04-06</br>
 <https://github.com/H4CK3RT3CH/github-dorks> ⭐ 92 | 🐛 1 | 🌐 Python | 📅 2017-07-25</br>
-<https://github.com/Vaidik-pandya/Github_recon_dorks/blob/main/gitdork.txt> ⭐ 20 | 🐛 0 | 🌐 HTML | 📅 2023-03-23 (for finding files)
+<https://github.com/Vaidik-pandya/Github_recon_dorks/blob/main/gitdork.txt> ⭐ 21 | 🐛 0 | 🌐 HTML | 📅 2023-03-23 (for finding files)
 
 <i>Many dorks for Github can also be used when searching other code hosting services (Bitbucket, Gitlab, Codeberg etc). You can use the special Google Custom Search Engine to search 20 code hosting services at a time  <https://cipher387.github.io/code_repository_google_custom_search_engines/></i>
 
@@ -260,7 +260,7 @@ Dorks for finding direct links to movies https://github.com/cipher387/Dorks-coll
 | ASHOK (osint swiss knife)                                                   | <https://github.com/ankitdobhal/Ashok> ⭐ 447 \| 🐛 2 \| 🌐 Python \| 📅 2022-01-25                   |
 | Padago (Automate Google Hacking Database scraping and searching)            | <https://github.com/opsdisk/pagodo> ⚠️ Archived                                                      |
 | Katana (Python tool that automates Google Hacking/Dorking and supports Tor) | <https://github.com/TebbaaX/Katana> ⚠️ Archived                                                      |
-| GO Dork (fast google search result scanner)                                 | <https://github.com/dwisiswant0/go-dork> ⭐ 1,313 \| 🐛 9 \| 🌐 Go \| 📅 2024-02-04                   |
+| GO Dork (fast google search result scanner)                                 | <https://github.com/dwisiswant0/go-dork> ⭐ 1,314 \| 🐛 9 \| 🌐 Go \| 📅 2024-02-04                   |
 | Snitch                                                                      | <https://github.com/Smaash/snitch> ⭐ 399 \| 🐛 1 \| 🌐 Python \| 📅 2022-04-19                       |
 | Dorks Eye                                                                   | <https://github.com/BullsEye0/dorks-eye> ⭐ 950 \| 🐛 2 \| 🌐 Python \| 📅 2026-10-01                 |
 | SQLI Dorks generator                                                        | <https://github.com/Zold1/sqli-dorks-generator> ⭐ 61 \| 🐛 1 \| 🌐 Python \| 📅 2024-12-06           |
@@ -302,4 +302,4 @@ Thank you for following me! [@cyb\_detective](https://cybdetective.com)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

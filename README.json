@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "netlas-io",
             "repo": "netlas-dorks",
-            "stars": 212,
+            "stars": 213,
             "topics": [
               "osint",
               "penetration-testing",
@@ -44,7 +44,7 @@
             "open_issues": 10,
             "owner": "techgaun",
             "repo": "github-dorks",
-            "stars": 3312,
+            "stars": 3313,
             "topics": [
               "dork",
               "dorker",
@@ -342,7 +342,7 @@
             "open_issues": 0,
             "owner": "opsdisk",
             "repo": "pagodo",
-            "stars": 3418,
+            "stars": 3419,
             "topics": [
               "bugbounty",
               "dork",
@@ -398,7 +398,7 @@
             "open_issues": 9,
             "owner": "dwisiswant0",
             "repo": "go-dork",
-            "stars": 1313,
+            "stars": 1314,
             "topics": [
               "bing-dorks",
               "bugbounty",
@@ -539,7 +539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:16:32.271Z",
+    "last_updated": "2026-12-02T04:31:36.103Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of Github repositories and articles with list of dorks for different search engines",
@@ -551,7 +551,7 @@
       "open_issues": 2,
       "owner": "cipher387",
       "repo": "Dorks-collections-list",
-      "stars": 2803,
+      "stars": 2806,
       "topics": [
         "awesome",
         "awesome-list",
