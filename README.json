@@ -173,11 +173,11 @@
             "id": 205915356,
             "language": null,
             "license": "GPL-3.0",
-            "last_commit": "2026-11-05T18:50:41Z",
+            "last_commit": "2026-12-02T13:58:55Z",
             "open_issues": 1,
             "owner": "BullsEye0",
             "repo": "google_dork_list",
-            "stars": 1960,
+            "stars": 1962,
             "topics": [
               "dorks"
             ]
@@ -200,7 +200,7 @@
             "open_issues": 6,
             "owner": "IvanGlinkin",
             "repo": "Fast-Google-Dorks-Scan",
-            "stars": 1746,
+            "stars": 1745,
             "topics": []
           },
           "first_seen": "2026-08-28T19:27:22.386Z"
@@ -342,7 +342,7 @@
             "open_issues": 0,
             "owner": "opsdisk",
             "repo": "pagodo",
-            "stars": 3419,
+            "stars": 3420,
             "topics": [
               "bugbounty",
               "dork",
@@ -450,7 +450,7 @@
             "id": 260192624,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-10-01T19:17:46Z",
+            "last_commit": "2026-12-02T14:04:01Z",
             "open_issues": 2,
             "owner": "BullsEye0",
             "repo": "dorks-eye",
@@ -539,7 +539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:31:36.103Z",
+    "last_updated": "2026-12-03T09:04:43.978Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of Github repositories and articles with list of dorks for different search engines",
